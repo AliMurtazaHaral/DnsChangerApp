@@ -1,0 +1,6 @@
+com.dns.dnschangerapp.test.app-core-1.5.0-0 /Users/mac/.gradle/caches/8.13/transforms/298bfdda168b080b1598c64b277fc901/transformed/core-1.5.0/res
+com.dns.dnschangerapp.test.app-annotation-experimental-1.4.1-1 /Users/mac/.gradle/caches/8.13/transforms/da37d15b33513ab16380e78b626b552e/transformed/annotation-experimental-1.4.1/res
+com.dns.dnschangerapp.test.app-androidTest-2 /Users/mac/Desktop/Android/Under Working/DnsChangerApp/app/build/generated/res/resValues/androidTest/debug
+com.dns.dnschangerapp.test.app-mergeDebugAndroidTestResources-3 /Users/mac/Desktop/Android/Under Working/DnsChangerApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.dns.dnschangerapp.test.app-mergeDebugAndroidTestResources-4 /Users/mac/Desktop/Android/Under Working/DnsChangerApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.dns.dnschangerapp.test.app-debugAndroidTest-5 /Users/mac/Desktop/Android/Under Working/DnsChangerApp/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

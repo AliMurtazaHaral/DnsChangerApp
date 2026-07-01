@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.protex.b.dns.app-mergeReleaseResources-50:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Ali Murtaza\\AppData\\Local\\Temp\\cursor-sandbox-cache\\2d4dbdef4f19af11da53ed1b443365a4\\gradle\\caches\\8.13\\transforms\\b7623ad33af2910edfccaddeda4350f5\\transformed\\appcompat-1.6.1\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}

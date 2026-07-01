@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.dns.dnschangerapp-mergeDebugResources-50:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "/Users/mac/.gradle/caches/8.13/transforms/e24090294ee94638324738beeb743aae/transformed/material-1.10.0/res/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "76",
+                        "endOffsets": "127"
+                    }
+                }
+            ]
+        }
+    ]
+}

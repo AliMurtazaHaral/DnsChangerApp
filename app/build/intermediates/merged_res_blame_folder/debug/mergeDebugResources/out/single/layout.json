@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_privacy.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_privacy.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/activity_main.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_change_dns.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_change_dns.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_settings.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_home.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_splash.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_about_us.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_about_us.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_terms.xml",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_terms.xml"
+    },
+    {
+        "merged": "com.dns.dnschangerapp-mergeDebugResources-51:/layout/fragment_terms.xml",
+        "source": "com.dns.dnschangerapp-main-54:/layout/fragment_terms.xml"
+    }
+]

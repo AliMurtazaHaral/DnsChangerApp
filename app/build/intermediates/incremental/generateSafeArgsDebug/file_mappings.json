@@ -1,0 +1,1 @@
+[{"navFile":"src/main/res/navigation/nav_graph.xml","javaFiles":["com.dns.dnschangerapp.presentation.fragments.SplashFragmentDirections","com.dns.dnschangerapp.presentation.fragments.HomeFragmentDirections","com.dns.dnschangerapp.presentation.fragments.SettingsFragmentDirections"]}]

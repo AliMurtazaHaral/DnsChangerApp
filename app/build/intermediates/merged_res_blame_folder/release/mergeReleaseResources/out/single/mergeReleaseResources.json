@@ -1,0 +1,174 @@
+[
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_switch_thumb.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/switch_thumb.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_fragment_settings.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_network_icon.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/network_icon.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_settings_icon.png.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/settings_icon.png"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_app_back.png.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/app_back.png"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/font_neue_machina_regular.otf.flat",
+        "source": "com.protex.b.dns.app-main-53:/font/neue_machina_regular.otf"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_activity_main.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_switch_track.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/switch_track.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/xml_data_extraction_rules.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/xml_backup_rules.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_fragment_terms.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/fragment_terms.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_app_icon.png.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/app_icon.png"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_fragment_splash.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_word_border_icon.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/word_border_icon.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/navigation_nav_graph.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_fragment_about_us.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/fragment_about_us.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/font_neue_machina_ultrabold.otf.flat",
+        "source": "com.protex.b.dns.app-main-53:/font/neue_machina_ultrabold.otf"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_word_icon.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/word_icon.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_fragment_home.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_forward_icon.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/forward_icon.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_fragment_change_dns.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/fragment_change_dns.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.protex.b.dns.app-main-53:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/layout_fragment_privacy.xml.flat",
+        "source": "com.protex.b.dns.app-main-53:/layout/fragment_privacy.xml"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/drawable_home_back.png.flat",
+        "source": "com.protex.b.dns.app-main-53:/drawable/home_back.png"
+    },
+    {
+        "merged": "com.protex.b.dns.app-release-52:/font_neue_machina_light.otf.flat",
+        "source": "com.protex.b.dns.app-main-53:/font/neue_machina_light.otf"
+    }
+]

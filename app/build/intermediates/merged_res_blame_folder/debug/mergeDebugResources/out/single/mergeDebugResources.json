@@ -1,0 +1,194 @@
+[
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/xml_backup_rules.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_switch_thumb_on.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/switch_thumb_on.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_fragment_about_us.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_about_us.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_fragment_change_dns.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_change_dns.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_fragment_privacy.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_privacy.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/font_neue_machina_ultrabold.otf.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/font/neue_machina_ultrabold.otf"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/font_neue_machina_regular.otf.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/font/neue_machina_regular.otf"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_activity_main.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_word_border_icon.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/word_border_icon.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_fragment_settings.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.dns.dnschangerapp-debug-52:/layout_fragment_terms.xml.flat",
+        "source": "com.dns.dnschangerapp-main-54:/layout/fragment_terms.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/navigation_nav_graph.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_app_back.png.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/app_back.png"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_switch_track_on.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/switch_track_on.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_fragment_home.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_fragment_splash.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_switch_thumb.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/switch_thumb.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_switch_thumb_off.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/switch_thumb_off.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_word_icon.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/word_icon.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_home_back.png.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/home_back.png"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_forward_icon.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/forward_icon.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_settings_icon.png.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/settings_icon.png"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_app_icon.png.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/app_icon.png"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/font_neue_machina_light.otf.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/font/neue_machina_light.otf"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_switch_track_off.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/switch_track_off.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/layout_fragment_terms.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/layout/fragment_terms.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_switch_track.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/switch_track.xml"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-debug-52:/drawable_network_icon.xml.flat",
+        "source": "/Users/mac/.gradle/daemon/8.13/com.dns.dnschangerapp-main-54:/drawable/network_icon.xml"
+    }
+]
