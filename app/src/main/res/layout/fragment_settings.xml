@@ -33,6 +33,89 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:text="Ad privacy"
+                android:fontFamily="@font/neue_machina_regular"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12ssp"/>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/tv_auth_action"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/ad_privacy_options"
+                android:gravity="end|center"
+                android:fontFamily="@font/neue_machina_regular"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9ssp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Subscription"
+                android:fontFamily="@font/neue_machina_regular"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12ssp"/>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/tv_auth_state"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="Free User"
+                android:gravity="end|center"
+                android:fontFamily="@font/neue_machina_regular"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9ssp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Remove Ads"
+                android:fontFamily="@font/neue_machina_regular"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12ssp"/>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/tv_remove_ads"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="Upgrade"
+                android:gravity="end|center"
+                android:fontFamily="@font/neue_machina_regular"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9ssp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_20sdp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:text="@string/about_us"
                 android:fontFamily="@font/neue_machina_regular"
                 android:textColor="@color/white"

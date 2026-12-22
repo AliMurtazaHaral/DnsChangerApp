@@ -10,10 +10,38 @@
         android:name="com.protex.b.dns.presentation.fragments.SplashFragment"
         android:label="fragment_splash"
         tools:layout="@layout/fragment_splash" >
+
         <action
             android:id="@+id/action_splashFragment_to_homeFragment"
             app:destination="@id/homeFragment" />
+
     </fragment>
+
+    <fragment
+        android:id="@+id/subscriptionPlansFragment"
+        android:name="com.protex.b.dns.presentation.fragments.SubscriptionPlansFragment"
+        android:label="fragment_subscription_plans"
+        tools:layout="@layout/fragment_subscription_plans">
+
+        <action
+            android:id="@+id/action_subscriptionPlansFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/premiumSuccessFragment"
+        android:name="com.protex.b.dns.presentation.fragments.PremiumSuccessFragment"
+        android:label="fragment_premium_success"
+        tools:layout="@layout/fragment_premium_success">
+        <action
+            android:id="@+id/action_premiumSuccessFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
     <fragment
         android:id="@+id/homeFragment"
         android:name="com.protex.b.dns.presentation.fragments.HomeFragment"
@@ -25,7 +53,18 @@
         <action
             android:id="@+id/action_homeFragment_to_changeDnsFragment"
             app:destination="@id/changeDnsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_premiumSubscriptionFragment"
+            app:destination="@id/premiumSubscriptionFragment" />
     </fragment>
+
+    <fragment
+        android:id="@+id/premiumSubscriptionFragment"
+        android:name="com.protex.b.dns.presentation.fragments.PremiumSubscriptionFragment"
+        android:label="fragment_premium_subscription"
+        tools:layout="@layout/fragment_premium_subscription">
+    </fragment>
+
     <fragment
         android:id="@+id/settingsFragment"
         android:name="com.protex.b.dns.presentation.fragments.SettingsFragment"
@@ -40,7 +79,12 @@
         <action
             android:id="@+id/action_settingsFragment_to_termsFragment"
             app:destination="@id/termsFragment" />
+
+        <action
+            android:id="@+id/action_settingsFragment_to_subscriptionPlansFragment"
+            app:destination="@id/subscriptionPlansFragment" />
     </fragment>
+    
     <fragment
         android:id="@+id/changeDnsFragment"
         android:name="com.protex.b.dns.presentation.fragments.ChangeDnsFragment"

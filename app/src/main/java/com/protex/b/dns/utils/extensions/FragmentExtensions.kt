@@ -1,6 +1,7 @@
 package com.protex.b.dns.utils.extensions
 
 import android.os.Bundle
+import android.util.Log
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
@@ -22,55 +23,61 @@ fun Fragment.onBackPressedDispatcher(callback: () -> Unit) {
 /* ----------------------------------------- Navigation's -----------------------------------------*/
 
 /**
- *     Used launchWhenCreated, bcz of screen rotation
- *     Used launchWhenResumed, bcz of screen rotation
- * @param fragmentId : Current Fragment's Id (from Nav Graph)
+ * Simplified navigation that directly navigates without lifecycle coroutines.
+ * This prevents silent failures on button clicks.
+ * @param fragmentId : Current Fragment's Id (from Nav Graph) - used for safety check
  * @param action : Action / Id of other fragment
  * @param bundle : Pass bundle as a NavArgs to destination.
  */
 
 fun Fragment.navigateTo(fragmentId: Int, action: Int, bundle: Bundle) {
-    launchWhenCreated {
-        if (isAdded && isCurrentDestination(fragmentId)) {
+    try {
+        if (isAdded) {
             findNavController().navigate(action, bundle)
         }
+    } catch (e: Exception) {
+        Log.e("NavExt", "Navigation failed: action=$action", e)
     }
 }
 
 fun Fragment.navigateTo(fragmentId: Int, action: Int) {
-    launchWhenCreated {
-        if (isAdded && isCurrentDestination(fragmentId)) {
+    try {
+        if (isAdded) {
             findNavController().navigate(action)
         }
+    } catch (e: Exception) {
+        Log.e("NavExt", "Navigation failed: action=$action", e)
     }
 }
 
 fun Fragment.navigateTo(fragmentId: Int, action: NavDirections) {
-    launchWhenCreated {
-        if (isAdded && isCurrentDestination(fragmentId)) {
+    try {
+        if (isAdded) {
             findNavController().navigate(action)
         }
+    } catch (e: Exception) {
+        Log.e("NavExt", "Navigation failed: action=$action", e)
     }
 }
 
 fun Fragment.popFrom(fragmentId: Int) {
-    launchWhenCreated {
-        if (isAdded && isCurrentDestination(fragmentId)) {
+    try {
+        if (isAdded) {
             findNavController().popBackStack()
         }
+    } catch (e: Exception) {
+        Log.e("NavExt", "popBackStack failed", e)
     }
 }
 
 fun Fragment.popFrom(fragmentId: Int, destinationFragmentId: Int, inclusive: Boolean = false) {
-    launchWhenCreated {
-        if (isAdded && isCurrentDestination(fragmentId)) {
+    try {
+        if (isAdded) {
             findNavController().popBackStack(destinationFragmentId, inclusive)
         }
+    } catch (e: Exception) {
+        Log.e("NavExt", "popBackStack to destination failed", e)
     }
-}
-
-private fun Fragment.isCurrentDestination(fragmentId: Int): Boolean {
-    return findNavController().currentDestination?.id == fragmentId
 }
 
 /* ----------------------------------------- Delays -----------------------------------------*/

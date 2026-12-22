@@ -4,6 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
     tools:context=".presentation.fragments.ChangeDnsFragment">
 
     <com.google.android.material.imageview.ShapeableImageView
@@ -13,14 +14,22 @@
         android:scaleType="centerCrop"
         android:paddingHorizontal="-20dp"/>
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_content"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
         android:layout_marginTop="@dimen/_50sdp"
-        android:orientation="vertical"
+        android:layout_marginBottom="@dimen/_12sdp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/ad_vpn_banner">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
 
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
@@ -63,7 +72,7 @@
                         android:id="@+id/tv_google_ping"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="21ms | DoT/DoH"
+                        android:text="@string/dns_shared_resolver"
                         android:textColor="@color/white"
                         android:fontFamily="@font/neue_machina_regular"
                         android:textSize="@dimen/_8ssp"
@@ -142,7 +151,7 @@
                         android:drawableStart="@drawable/network_icon"
                         android:drawablePadding="@dimen/_5sdp"
                         android:fontFamily="@font/neue_machina_regular"
-                        android:text="19ms | DoT/DoH"
+                        android:text="@string/dns_shared_resolver"
                         android:textColor="@color/white"
                         android:textSize="@dimen/_8ssp" />
                 </LinearLayout>
@@ -215,7 +224,7 @@
                         android:id="@+id/tv_ad_ping"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="25ms | DoT/DoH"
+                        android:text="@string/dns_adguard_resolver"
                         android:textColor="@color/white"
                         android:fontFamily="@font/neue_machina_regular"
                         android:textSize="@dimen/_8ssp"
@@ -290,7 +299,7 @@
                         android:id="@+id/tv_open_ping"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="16ms | DoT/DoH"
+                        android:text="@string/dns_shared_resolver"
                         android:textColor="@color/white"
                         android:fontFamily="@font/neue_machina_regular"
                         android:textSize="@dimen/_8ssp"
@@ -322,6 +331,20 @@
 
         </com.google.android.material.card.MaterialCardView>
 
-    </LinearLayout>
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/ad_vpn_banner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_12sdp"
+        ads:adSize="BANNER"
+        ads:adUnitId="@string/vpn_banner_ad_unit_id"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+

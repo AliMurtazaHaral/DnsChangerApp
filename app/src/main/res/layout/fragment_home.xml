@@ -4,6 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
     tools:context=".presentation.fragments.HomeFragment">
 
     <com.google.android.material.imageview.ShapeableImageView
@@ -12,35 +13,118 @@
         android:src="@drawable/home_back"
         android:scaleType="fitXY" />
 
-    <com.google.android.material.imageview.ShapeableImageView
+    <androidx.appcompat.widget.AppCompatImageView
         android:id="@+id/iv_top_icon"
         android:layout_width="@dimen/_40sdp"
         android:layout_height="@dimen/_40sdp"
-        android:layout_marginTop="@dimen/_50sdp"
+        android:layout_marginTop="2dp"
         android:layout_marginStart="@dimen/_20sdp"
-        android:src="@drawable/app_icon"
+        android:src="@drawable/ic_home_brand"
+        android:contentDescription="@string/app_name"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"/>
+        app:layout_constraintStart_toStartOf="parent" />
 
-    <com.google.android.material.imageview.ShapeableImageView
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="8dp"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        app:layout_constraintStart_toEndOf="@id/iv_top_icon"
+        app:layout_constraintEnd_toStartOf="@id/btn_premium"
+        app:layout_constraintTop_toTopOf="@id/iv_top_icon"
+        app:layout_constraintBottom_toBottomOf="@id/iv_top_icon">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/home_brand_title"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="16sp"
+            app:autoSizeMaxTextSize="24sp"
+            app:autoSizeStepGranularity="1sp" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="@string/home_brand_subtitle"
+            android:textColor="#A4B8D5"
+            android:textSize="10sp"
+            android:fontFamily="sans-serif"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="8sp"
+            app:autoSizeMaxTextSize="10sp"
+            app:autoSizeStepGranularity="1sp" />
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatImageView
         android:id="@+id/iv_top_settings"
-        android:layout_width="@dimen/_20sdp"
-        android:layout_height="@dimen/_20sdp"
+        android:layout_width="32dp"
+        android:layout_height="48dp"
         android:layout_marginEnd="@dimen/_20sdp"
+        android:padding="4dp"
         android:src="@drawable/settings_icon"
+        android:translationY="6dp"
+        app:tint="#D9E6F6"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@id/iv_top_icon"
-        app:layout_constraintBottom_toBottomOf="@id/iv_top_icon"/>
+        app:layout_constraintBottom_toBottomOf="@id/iv_top_icon" />
 
-    <com.google.android.material.imageview.ShapeableImageView
-        android:id="@+id/iv_mid_icon"
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_premium"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginEnd="12dp"
+        android:backgroundTint="#071A35"
+        android:minWidth="96dp"
+        android:minHeight="0dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:insetLeft="0dp"
+        android:insetRight="0dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="Premium"
+        android:textAllCaps="false"
+        android:singleLine="true"
+        android:maxLines="1"
+        android:letterSpacing="0"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:fontFamily="sans-serif-medium"
+        android:translationY="6dp"
+        app:icon="@drawable/ic_home_premium_crown"
+        app:iconSize="18dp"
+        app:iconGravity="textStart"
+        app:iconPadding="6dp"
+        app:iconTint="#FFFFFF"
+        app:cornerRadius="24dp"
+        app:strokeColor="#19365C"
+        app:strokeWidth="1dp"
+        app:layout_constraintEnd_toStartOf="@id/iv_top_settings"
+        app:layout_constraintTop_toTopOf="@id/iv_top_icon"
+        app:layout_constraintBottom_toBottomOf="@id/iv_top_icon" />
+
+    <!-- Preserve the original logo's layout space without displaying the logo. -->
+    <Space
+        android:id="@+id/home_logo_space"
         android:layout_width="@dimen/_100sdp"
         android:layout_height="@dimen/_100sdp"
-        android:layout_marginTop="@dimen/_50sdp"
-        android:src="@drawable/app_icon"
+        android:layout_marginTop="@dimen/_98sdp"
         app:layout_constraintTop_toBottomOf="@id/iv_top_icon"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+        app:layout_constraintEnd_toEndOf="parent" />
 
     <androidx.appcompat.widget.SwitchCompat
         android:id="@+id/switch_custom"
@@ -51,7 +135,7 @@
         app:track="@drawable/switch_track"
         app:thumbTint="@null"
         app:trackTint="@null"
-        app:layout_constraintTop_toBottomOf="@id/iv_mid_icon"
+        app:layout_constraintTop_toBottomOf="@id/home_logo_space"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
@@ -73,7 +157,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="@dimen/_10sdp"
-        android:text="@string/your_internet_is_not_private"
+        android:text="@string/dns_inactive_detail"
         android:textSize="@dimen/_12ssp"
         android:fontFamily="@font/neue_machina_regular"
         android:textColor="@color/white"
@@ -87,6 +171,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="@dimen/_30sdp"
+        android:layout_marginBottom="@dimen/_12sdp"
         app:cardCornerRadius="@dimen/_20sdp"
         app:strokeColor="@color/white"
         app:strokeWidth="@dimen/_1sdp"
@@ -94,7 +179,7 @@
         app:layout_constraintTop_toBottomOf="@id/tv_private"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent">
+        app:layout_constraintBottom_toTopOf="@id/ad_home_banner">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -128,7 +213,7 @@
                     android:id="@+id/tv_dns_ping"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="21ms | DoT/DoH"
+                    android:text="@string/dns_shared_resolver"
                     android:textColor="@color/white"
                     android:fontFamily="@font/neue_machina_regular"
                     android:textSize="@dimen/_8ssp"
@@ -146,5 +231,16 @@
 
 
     </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/ad_home_banner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_12sdp"
+        ads:adSize="BANNER"
+        ads:adUnitId="@string/home_banner_ad_unit_id"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -18,13 +18,14 @@ val hasReleaseKeystore = releaseKeystoreFile?.exists() == true
 android {
     namespace = "com.protex.b.dns"
     compileSdk = 36
+    buildToolsVersion = "35.0.0"
 
     defaultConfig {
         applicationId = "com.protex.b.dns"
         minSdk = 24
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = providers.gradleProperty("releaseVersionCode").orElse("9").get().toInt()
+        versionName = "1.7"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -47,7 +48,7 @@ android {
 
     buildTypes {
         release {
-            signingConfig = if (hasReleaseKeystore) signingConfigs.getByName("release") else signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
@@ -62,10 +63,6 @@ android {
     kotlinOptions {
         jvmTarget = "11"
     }
-}
-
-afterEvaluate {
-    tasks.findByName("bundleRelease")?.dependsOn(":createKeystore")
 }
 
 dependencies {
@@ -86,4 +83,16 @@ dependencies {
 
     implementation(libs.sdp.android)
     implementation(libs.ssp.android)
+    implementation(libs.play.services.ads)
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4")
+    implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.8.4")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1")
+
+    // Google Play Billing (subscriptions)
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.android.billingclient:billing:9.1.0")
+    implementation("com.google.android.ump:user-messaging-platform:3.2.0")
+    
 }
+
+

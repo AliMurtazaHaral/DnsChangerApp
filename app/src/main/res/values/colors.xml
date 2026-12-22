@@ -2,4 +2,14 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="premium_background">#0B0E14</color>
+    <color name="premium_card_background">#141A24</color>
+    <color name="premium_card_stroke">#1E2736</color>
+    <color name="premium_green">#2EE66B</color>
+    <color name="premium_green_dark">#1A3D2A</color>
+    <color name="premium_green_glow">#332EE66B</color>
+    <color name="premium_text_secondary">#8B93A3</color>
+    <color name="premium_text_tertiary">#6B7280</color>
+    <color name="premium_duration_box_bg">#0F151D</color>
 </resources>

@@ -1,20 +1,21 @@
 package com.protex.b.dns.utils.extensions
 
+import android.util.Log
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
-import androidx.lifecycle.withCreated
-import androidx.lifecycle.withResumed
-import androidx.lifecycle.withStarted
 import kotlinx.coroutines.launch
 
+/**
+ * Simplified: just runs the callback on lifecycleScope.
+ * The deprecated withCreated/withStarted/withResumed wrappers are removed
+ * to prevent silent swallowing of exceptions in navigation callbacks.
+ */
 fun LifecycleOwner.launchWhenCreated(callback: () -> Unit) {
-    lifecycleScope.launch { lifecycle.withCreated(callback) }
-}
-
-fun LifecycleOwner.launchWhenStarted(callback: () -> Unit) {
-    lifecycleScope.launch { lifecycle.withStarted(callback) }
-}
-
-fun LifecycleOwner.launchWhenResumed(callback: () -> Unit) {
-    lifecycleScope.launch { lifecycle.withResumed(callback) }
+    lifecycleScope.launch {
+        try {
+            callback()
+        } catch (e: Exception) {
+            Log.e("LifecycleExt", "Error in launchWhenCreated", e)
+        }
+    }
 }

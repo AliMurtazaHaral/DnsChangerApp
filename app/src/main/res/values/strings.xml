@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">Protex.B</string>
+    <string name="home_brand_title">Protex<font color="#008DE8">.B</font></string>
+    <string name="home_brand_subtitle">DNS Changer Premium</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="dns_changer">Dns Changer</string>
@@ -15,41 +17,127 @@
     <string name="terms_and_conditions">Terms and Conditions</string>
     <string name="connect">Connect</string>
     <string name="google_dns">Google DNS</string>
+    <string name="admob_app_id">ca-app-pub-6581759721822448~1911855184</string>
+    <string name="home_banner_ad_unit_id">ca-app-pub-6581759721822448/4159543330</string>
+    <string name="vpn_banner_ad_unit_id">ca-app-pub-6581759721822448/5241524863</string>
+    <string name="interstitial_ad_unit_id">ca-app-pub-6581759721822448/9243947071</string>
+    <string name="remove_ads">Remove Ads</string>
+    <string name="continue_with_ads">Continue with Ads</string>
+    <string name="subscribe_now">Subscribe Now</string>
+    <string name="subscription_plans">Subscription Plans</string>
+    <string name="payment">Payment</string>
+    <string name="premium_success">Premium Success</string>
+    <string name="weekly_plan">Available price from Google Play</string>
+    <string name="monthly_plan">Available price from Google Play</string>
+    <string name="six_month_plan">Available price from Google Play</string>
+    <string name="yearly_plan">Available price from Google Play</string>
+    <string name="premium_active">Premium Active</string>
+    <string name="free_user">Free User</string>
+    <string name="subscription_required_title">Remove Ads</string>
+    <string name="subscription_required_message">Enjoy an ad-free experience by upgrading to Premium.</string>
+    <string name="premium_purchase_complete">Your premium purchase was activated</string>
+    <string name="network_error">Network error. Please try again.</string>
+    <string name="invalid_input">Please check your input and try again.</string>
+    <string name="session_expired">Your subscription has expired.</string>
+    <string name="payment_failed">Payment failed. Please try again.</string>
+    <string name="restore_purchase">Restore Purchase</string>
+    <string name="success">Success</string>
+    <string name="restore_no_active_subscription">No active subscription found to restore.</string>
+
+    <string name="premium_details">A subscription is required to remove ads and unlock premium features.</string>
+
+    <string name="premium_title_dns_changer">DNS CHANGER</string>
+    <string name="premium_title_premium">PREMIUM</string>
+    <string name="premium_badge">Premium</string>
+    <string name="premium_go_ad_free">Go Ad-Free</string>
+    <string name="premium_hero_description">Remove all advertisements and enjoy an uninterrupted experience.</string>
+    <string name="premium_benefit_no_ads">No Ads</string>
+    <string name="premium_benefit_no_ads_desc">Enjoy a clean and distraction-free experience.</string>
+    <string name="premium_choose_plan">CHOOSE YOUR PLAN</string>
+    <string name="premium_cancel_anytime">Manage in Google Play</string>
+    <string name="premium_cancel_anytime_desc">Cancel renewals or manage prepaid access in Google Play.</string>
+    <string name="premium_buy">Buy</string>
+
+    <string name="plan_weekly_title">Weekly</string>
+    <string name="plan_weekly_billing">Billed weekly</string>
+    <string name="plan_weekly_price">Available price from Google Play</string>
+    <string name="plan_weekly_sub_price">Available price from Google Play</string>
+    <string name="plan_weekly_duration">1</string>
+    <string name="plan_weekly_duration_unit">WEEK</string>
+
+    <string name="plan_monthly_title">Monthly</string>
+    <string name="plan_monthly_billing">Billed monthly</string>
+    <string name="plan_monthly_price">Available price from Google Play</string>
+    <string name="plan_monthly_sub_price">Available price from Google Play</string>
+    <string name="plan_monthly_duration">1</string>
+    <string name="plan_monthly_duration_unit">MONTH</string>
+
+    <string name="plan_six_months_title">6 Months</string>
+    <string name="plan_six_months_billing">Billed every 6 months</string>
+    <string name="plan_six_months_price">Available price from Google Play</string>
+    <string name="plan_six_months_sub_price">Available price from Google Play</string>
+    <string name="plan_six_months_duration">6</string>
+    <string name="plan_six_months_duration_unit">MONTHS</string>
+    <string name="plan_six_months_save"></string>
+
+    <string name="plan_yearly_title">Yearly</string>
+    <string name="plan_yearly_billing">Billed yearly</string>
+    <string name="plan_yearly_price">Available price from Google Play</string>
+    <string name="plan_yearly_sub_price">Available price from Google Play</string>
+    <string name="plan_yearly_duration">12</string>
+    <string name="plan_yearly_duration_unit">MONTHS</string>
+    <string name="plan_yearly_save"></string>
 
     <string name="privacy_policy"><![CDATA[
-    Privacy Policy
-    Effective Date: June 19, 2025
+Protex.B Privacy Policy
+Updated October 13, 2026
 
-    Welcome to DNS Changer. This Privacy Policy explains how we collect, use, and protect your information when you use our DNS changer mobile application.
+DNS service
+Protex.B uses Android VpnService to forward system DNS lookups to Google Public DNS over HTTPS. Google receives requested domain names and your connection IP address. AdGuard DNS instead sends these lookups to AdGuard over HTTPS to filter advertising and tracking domains. AdGuard receives the requested domains and your connection IP address. Google DNS, Cloudflare DNS and OpenDNS each use their own selected provider over HTTPS. Cloudflare privacy: https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/ OpenDNS privacy: https://www.cisco.com/c/en/us/about/legal/privacy-full.html AdGuard privacy: https://adguard-dns.io/en/privacy.html Protex.B does not store DNS query logs or send DNS lookups to advertising services. Other internet traffic is not carried by this DNS tunnel. Apps using their own DNS or Android Private DNS may bypass it.
+Google Public DNS privacy: https://developers.google.com/speed/public-dns/privacy
 
-    1. Information We Collect
-    We do not collect any personally identifiable information (PII). Specifically:
+Advertising and consent
+No app account, registration, name, email address or phone number is required. The free version uses Google AdMob and the Google User Messaging Platform. Google and its advertising partners may process IP addresses, app-set and other device/account identifiers, app interactions and diagnostic information to deliver, measure and protect advertising. The app opts out of Android Advertising ID and Android Ad Services permissions. This does not remove all SDK identifiers or collection: IP-derived approximate location, app interactions, diagnostic/performance data, and app-set/other SDK identifiers may still be collected and shared for advertising, analytics and fraud prevention over encrypted connections. Consent choices are requested where required. You can reopen available ad privacy choices from Settings. Premium removes advertisements inside Protex.B; it does not block ads in other apps or websites.
+Google privacy: https://policies.google.com/privacy
 
-    We do not collect names, emails, phone numbers, or any user-identifiable data.
+Subscriptions
+Google Play processes payments. Protex.B receives subscription product IDs, purchase tokens, purchase state and acknowledgement status to restore and activate Premium. We do not receive your payment-card details. Subscription status is checked with Google Play at startup, on return to the foreground, and periodically while the app remains visible. Entitlement is obtained from Google Play at app startup and resume. A process-memory grace period lasts at most 24 hours after a successful check; no persisted premium Boolean is trusted. No purchase verification backend is currently used.
 
-    We do not log DNS queries or internet activity.
+Local storage
+The app stores DNS selection, your acceptance of the DNS disclosure, ad-consent choices. Clear app storage or uninstall to remove app preferences. Google, Cloudflare, OpenDNS and AdGuard may retain information under their respective policies. Requests concerning Google-managed data can be made through your Google account controls. Google Public DNS documents temporary IP/query logs generally retained for 24–48 hours, with longer security/abuse exceptions and separate anonymized statistics. AdGuard public DNS documents aggregate statistics rather than personal query history. Provider policies govern their retention and deletion; uninstalling Protex.B does not erase provider records or cancel subscriptions.
 
-    We do not use cookies or trackers.
-
-    2. Permissions and Functionality
-    The App uses Apple’s NetworkExtension API to enable custom DNS profiles. This allows you to select a third-party DNS provider for improved privacy and ad blocking. All configuration changes are made locally on your device.
-
-    3. Use of Third-Party DNS Providers
-    You may choose to route your DNS queries through third-party providers like AdGuard DNS, Cloudflare DNS, or NextDNS. These services have their own privacy policies and practices. We do not control or take responsibility for how these services process your data.
-
-    4. Data Sharing and Storage
-    We do not store, share, or sell any user data.
-
-    All preferences and settings are stored locally on your device only.
-
-    5. Security
-    We follow best practices to ensure your configuration data remains secure and private. Since no personal data is collected or transmitted, your privacy is inherently protected.
-
-    6. Children’s Privacy
-    DNS Changer is not intended for use by children under the age of 13. We do not knowingly collect information from children.
-
-    7. Changes to this Policy
-    We may update this policy as needed. If changes are made, we will update this notice within the app.
+Support and changes
+Privacy contact: amirhossain342s2@gmail.com (the support address listed for Protex.B on Google Play). The publisher is identified on that listing. Changes to the app or its data practices will be reflected in this policy.
     ]]></string>
 
+
+    <string name="dns_shared_resolver">Google DNS over HTTPS</string>
+    <string name="dns_connecting">Connecting…</string>
+    <string name="dns_active_detail">DNS forwarding is active</string>
+    <string name="dns_inactive_detail">DNS forwarding is off</string>
+    <string name="dns_connection_error">DNS error: %1$s</string>
+    <string name="subscription_disclosure">Payment is charged to your Google Play account. The selected plan renews automatically at the displayed price and interval until canceled. Cancel in Google Play before the next renewal to avoid the next charge. Uninstalling this app does not cancel the subscription. Premium removes ads inside Protex.B only. DNS remains available without subscribing.</string>
+    <string name="subscription_terms"><![CDATA[
+Protex.B subscription terms
+Premium removes advertisements inside Protex.B. It does not block advertisements in other apps or websites and does not change the DNS resolver. The free DNS service remains available without a purchase.
+
+Prices and billing periods are supplied by Google Play for your account and country. Your Google Play account is charged when you confirm a purchase. Auto-renewing plans renew until canceled. Prepaid plans, including the currently configured monthly plan, are charged once and do not auto-renew; access ends after the paid period unless extended in Google Play. Manage or cancel it in Google Play under Payments & subscriptions → Subscriptions before the next renewal to avoid the next charge. Uninstalling the app does not cancel it. Access normally remains until the end of the paid period after cancellation. Refunds and payment disputes are handled under Google Play policies and applicable consumer rights.
+
+Pending payments do not activate Premium. Restore uses the Google account that owns the subscription. Internet access and Google Play are needed for purchase and periodic entitlement checks. DNS availability depends on your connection and the selected resolver. The DNS tunnel does not anonymize or encrypt all internet traffic. AdGuard DNS uses AdGuard filtering; Google DNS, Cloudflare DNS and OpenDNS use their respective providers. Filtering cannot block every advertisement.
+
+Support: use the developer contact on the Protex.B Google Play listing.
+    ]]></string>
+    <string name="manage_subscription">Manage or cancel subscription</string>
+    <string name="ad_privacy_options">Ad privacy choices</string>
+    <string name="vpn_provider_disclosure">Protex.B uses Android VPN permission to send system DNS lookups (the domain names your apps request) to %1$s over encrypted HTTPS. The selected provider receives those queries and your connection IP address. Protex.B does not log DNS queries or share them with advertisers.\n\nOther internet traffic is not tunneled or anonymized.\n\nTap Agree and connect to continue to Android VPN permission.</string>
+    <string name="vpn_disclosure_title">Connect DNS through Google</string>
+    <string name="vpn_disclosure_message">Protex.B uses Android VPN permission to send system DNS lookups (the domain names your apps request) to Google Public DNS over encrypted HTTPS. Google receives those queries and your connection IP address. Protex.B does not log DNS queries or share them with advertisers.\n\nThis selection uses Google DNS. Other internet traffic is not tunneled or anonymized. This does not block advertisements outside Protex.B.\n\nTap Agree and connect to continue to Android VPN permission.</string>
+    <string name="vpn_disclosure_agree">Agree and connect</string>
+    <string name="dns_adguard_resolver">AdGuard DNS · Ad blocking</string>
+    <string name="vpn_adguard_title">Connect DNS through AdGuard</string>
+    <string name="vpn_adguard_message">Protex.B uses Android VPN permission to send system DNS lookups (the domain names your apps request) to AdGuard DNS over encrypted HTTPS. AdGuard receives those queries and your connection IP address to resolve domains and filter ads and trackers. Protex.B does not log DNS queries or share them with advertisers.\n\nOther internet traffic is not tunneled or anonymized. DNS filtering cannot block every ad. Apps using their own DNS may bypass it.\n\nTap Agree and connect to continue to Android VPN permission.</string>
 </resources>
+
+
+
+
